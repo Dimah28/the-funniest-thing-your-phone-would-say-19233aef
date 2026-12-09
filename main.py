@@ -1,10 +1,11 @@
 """The Funniest Thing Your Phone Would Say.
 
-One line in the phone's own voice. The joke has one clear idea: the
-phone is a packrat for the owner's lunch photos yet is left to starve
-at 1% battery every night. Voice: storage ("4,000 photos") and battery
-("starve at 1%"). Turn: it holds thousands of the owner's memories and
-is repaid with neglect. Short enough to repeat to a friend the same day.
+A single line spoken in the phone's own voice. The joke turns on one
+idea: the phone faithfully keeps 4,000 photos of its owner's lunches,
+yet every night it is left to starve at 1% battery. The voice is the
+phone's own — storage and battery, the two things it feels most — and
+the twist is that the keeper of all those memories is repaid with
+neglect. Short enough to repeat to a friend the same day.
 """
 
 import os
